@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260">
+<rect width="1100" height="260" fill="#0a1628"/>
+<g font-family="Verdana, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">
+<rect x="30" y="90" width="210" height="80" rx="12" fill="#123a5c" stroke="#c9a227"/>
+<text x="135" y="125">Daily CSV</text><text x="135" y="150" font-size="15" fill="#b8c7d9">rent · kWh · battery</text>
+<rect x="320" y="90" width="210" height="80" rx="12" fill="#123a5c" stroke="#c9a227"/>
+<text x="425" y="125">Audit core</text><text x="425" y="150" font-size="15" fill="#b8c7d9">flags + totals</text>
+<rect x="610" y="90" width="210" height="80" rx="12" fill="#123a5c" stroke="#c9a227"/>
+<text x="715" y="125">Verdicts</text><text x="715" y="150" font-size="15" fill="#b8c7d9">OK / WATCH / ACTION</text>
+<rect x="880" y="90" width="190" height="80" rx="12" fill="#123a5c" stroke="#c9a227"/>
+<text x="975" y="125">Reports</text><text x="975" y="150" font-size="15" fill="#b8c7d9">EN/BN · JSON · CSV</text>
+<g stroke="#c9a227" stroke-width="3"><path d="M240 130 H320"/><path d="M530 130 H610"/><path d="M820 130 H880"/></g>
+</g></svg>

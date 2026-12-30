@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a1628"/><stop offset="1" stop-color="#123a5c"/>
+</linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="120" fill="#c9a227" opacity="0.15"/>
+<text x="70" y="130" font-family="Verdana, sans-serif" font-size="58" font-weight="bold" fill="#ffffff">EasyBike Garage Guard</text>
+<text x="70" y="185" font-family="Verdana, sans-serif" font-size="26" fill="#c9a227">Rent arrears · charging kWh · battery fund — one offline audit</text>
+<text x="70" y="235" font-family="Verdana, sans-serif" font-size="20" fill="#b8c7d9">For Bangladesh battery-rickshaw garages · EN/BN reports · MIT</text>
+</svg>

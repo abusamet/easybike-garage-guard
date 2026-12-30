@@ -1,0 +1,1 @@
+# Security\n\nThis tool runs fully offline and reads only the CSV you pass it. Do not commit real driver names, phone numbers, or garage ledgers to issues or pull requests. Report vulnerabilities via a GitHub issue without personal data.\n

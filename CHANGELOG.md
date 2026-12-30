@@ -1,0 +1,1 @@
+# Changelog\n\n## v0.1.0 — 2026-12-30\n\n- Initial release: daily rent arrears, double-rented detection, charging kWh/cost, unmetered-charging and missing-reading flags, driver take-home share, idle/repair days, battery age and replacement-fund audit, EN/BN text, JSON and CSV reports, strict exit code.\n

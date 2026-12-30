@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easybike-garage-guard"
+version = "0.1.0"
+description = "Offline audit for Bangladesh battery-rickshaw/easybike garages: daily rent arrears, charging kWh and cost, unmetered charging, driver take-home share, battery replacement fund, EN/BN reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh","easybike","battery-rickshaw","garage","charging","small-business"]
+
+[project.scripts]
+easybike-garage-guard = "easybike_garage_guard.cli:main"
+
+[tool.setuptools]
+packages = ["easybike_garage_guard"]

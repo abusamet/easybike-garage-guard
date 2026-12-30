@@ -1,0 +1,1 @@
+# Contributing\n\nIssues and pull requests are welcome. Keep the tool offline, dependency-free, and honest: no hardcoded market rates, sample data must be obviously fictional, and every change needs a test.\n

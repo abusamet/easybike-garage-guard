@@ -1,0 +1,1 @@
+## What changed\n\n## Tests\n\n- [ ] `python -m pytest -q` passes\n- [ ] No real personal data or hardcoded market rates added\n

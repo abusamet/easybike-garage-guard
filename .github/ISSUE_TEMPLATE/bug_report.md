@@ -1,0 +1,1 @@
+---\nname: Bug report\nabout: Report a wrong calculation or crash\n---\n\n**CSV rows (fictionalise names/numbers)**\n\n**Command run**\n\n**Expected vs actual**\n

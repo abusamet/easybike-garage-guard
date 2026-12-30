@@ -1,0 +1,1 @@
+---\nname: Feature request\nabout: Suggest a garage-ledger check\n---\n\n**Problem**\n\n**Proposed check**\n

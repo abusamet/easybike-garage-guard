@@ -1,0 +1,6 @@
+date,vehicle_id,driver,status,daily_rent_taka,rent_paid_taka,driver_earnings_taka,charging_kwh,tariff_taka_per_kwh,metered,charging_paid_by,battery_age_months,battery_replacement_taka,battery_fund_saved_taka
+2026-12-27,EB-01,Driver A,rented,450,450,900,6.5,12,yes,garage,10,60000,40000
+2026-12-28,EB-01,Driver A,rented,450,300,820,6.2,12,yes,garage,10,60000,40000
+2026-12-27,EB-02,Driver B,rented,500,500,700,7.0,12,no,garage,20,65000,20000
+2026-12-28,EB-02,Driver B,idle,500,0,0,,12,yes,garage,20,65000,20000
+2026-12-28,EB-03,Driver C,repair,450,0,0,,12,yes,garage,6,60000,25000
